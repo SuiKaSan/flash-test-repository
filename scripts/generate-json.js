@@ -81,10 +81,10 @@ function parseFirmwareList(firmwareNameList) {
 // Map firmware type to a display name
 function mapFirmwareType(type, chipModel) {
     const mapping = {
-        zigbee: 'Zigbee Coordinator',
+        zigbee: 'Zigbee NCP',
         zigbeerouter: 'Zigbee Router',
-        openthread: 'OpenThread',
-        multipan: 'MultiPAN',
+        openthread: 'OpenThread RCP',
+        multipan: 'Multiprotocol RCP',
         router: 'Router',
         controller: 'Controller',
     };
