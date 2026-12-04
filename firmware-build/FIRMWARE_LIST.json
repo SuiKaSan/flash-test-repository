@@ -271,16 +271,6 @@
       "sdkVersion": ""
     },
     {
-      "name": "donglem_esp32_factory_2.0.0_115200.bin",
-      "dongleType": "Dongle-M",
-      "chipModel": "esp32",
-      "firmwareType": "Official",
-      "firmwareDesc": "factory",
-      "version": "2.0.0",
-      "baudRate": "115200",
-      "sdkVersion": ""
-    },
-    {
       "name": "donglem_mg24_multipan_stable_1.0.3_115200_4.6.0.gbl",
       "dongleType": "Dongle-M",
       "chipModel": "mg24",
@@ -288,26 +278,6 @@
       "firmwareDesc": "stable",
       "version": "1.0.3",
       "baudRate": "115200",
-      "sdkVersion": "4.6.0"
-    },
-    {
-      "name": "donglem_mg24_multipan_stable_1.0.3_460800_4.6.0.gbl",
-      "dongleType": "Dongle-M",
-      "chipModel": "mg24",
-      "firmwareType": "MultiPAN",
-      "firmwareDesc": "stable",
-      "version": "1.0.3",
-      "baudRate": "460800",
-      "sdkVersion": "4.6.0"
-    },
-    {
-      "name": "donglem_mg24_multipan_stable_1.0.3_921600_4.6.0.gbl",
-      "dongleType": "Dongle-M",
-      "chipModel": "mg24",
-      "firmwareType": "MultiPAN",
-      "firmwareDesc": "stable",
-      "version": "1.0.3",
-      "baudRate": "921600",
       "sdkVersion": "4.6.0"
     },
     {
@@ -329,76 +299,6 @@
       "version": "1.0.0",
       "baudRate": "115200",
       "sdkVersion": "7.4.5"
-    },
-    {
-      "name": "donglem_mg24_zigbee_stable_1.0.1_115200_8.2.2.gbl",
-      "dongleType": "Dongle-M",
-      "chipModel": "mg24",
-      "firmwareType": "Zigbee",
-      "firmwareDesc": "stable",
-      "version": "1.0.1",
-      "baudRate": "115200",
-      "sdkVersion": "8.2.2"
-    },
-    {
-      "name": "donglem_mg24_zigbee_stable_1.0.1_460800_8.2.2.gbl",
-      "dongleType": "Dongle-M",
-      "chipModel": "mg24",
-      "firmwareType": "Zigbee",
-      "firmwareDesc": "stable",
-      "version": "1.0.1",
-      "baudRate": "460800",
-      "sdkVersion": "8.2.2"
-    },
-    {
-      "name": "donglem_mg24_zigbee_stable_1.0.1_921600_8.2.2.gbl",
-      "dongleType": "Dongle-M",
-      "chipModel": "mg24",
-      "firmwareType": "Zigbee",
-      "firmwareDesc": "stable",
-      "version": "1.0.1",
-      "baudRate": "921600",
-      "sdkVersion": "8.2.2"
-    },
-    {
-      "name": "donglem_mg24_zigbee_stable_1.0.2_115200_9.1.0.gbl",
-      "dongleType": "Dongle-M",
-      "chipModel": "mg24",
-      "firmwareType": "Zigbee",
-      "firmwareDesc": "stable",
-      "version": "1.0.2",
-      "baudRate": "115200",
-      "sdkVersion": "9.1.0"
-    },
-    {
-      "name": "donglem_mg24_zigbee_stable_1.0.2_460800_9.1.0.gbl",
-      "dongleType": "Dongle-M",
-      "chipModel": "mg24",
-      "firmwareType": "Zigbee",
-      "firmwareDesc": "stable",
-      "version": "1.0.2",
-      "baudRate": "460800",
-      "sdkVersion": "9.1.0"
-    },
-    {
-      "name": "donglem_mg24_zigbee_stable_1.0.2_921600_9.1.0.gbl",
-      "dongleType": "Dongle-M",
-      "chipModel": "mg24",
-      "firmwareType": "Zigbee",
-      "firmwareDesc": "stable",
-      "version": "1.0.2",
-      "baudRate": "921600",
-      "sdkVersion": "9.1.0"
-    },
-    {
-      "name": "donglem_mg24_zigbeerouter_stable_1.0.0_115200_7.5.0.gbl",
-      "dongleType": "Dongle-M",
-      "chipModel": "mg24",
-      "firmwareType": "Zigbee Router",
-      "firmwareDesc": "stable",
-      "version": "1.0.0",
-      "baudRate": "115200",
-      "sdkVersion": "7.5.0"
     },
     {
       "name": "donglemp10_cc2674p10_openthread_stable_1.4-2.1_460800.hex",
